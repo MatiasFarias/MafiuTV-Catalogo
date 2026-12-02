@@ -17,3 +17,8 @@
 /tizen/*
 !/tizen/codigo.json
 !/tizen/codigo.json.sig
+!/roku/
+/roku/*
+!/roku/codigo.zip
+!/roku/codigo.json
+!/roku/codigo.json.sig
