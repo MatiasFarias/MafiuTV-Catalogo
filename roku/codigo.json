@@ -1,8 +1,8 @@
 {
  "tipo": "mafiutv-roku-codigo",
- "version": 2,
+ "version": 3,
  "base_minima": 1,
- "url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/4d3eef2d8263be68ca2a2f9659d9b7de0b4794ff/roku/codigo.zip",
- "sha256": "9a737850df94c59a070b8ee82353e0bfdad72b5bf779963d90dcc84f63825f23",
+ "url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/76d2ea5f2f72ab4d1807f96a5daec0441adcf944/roku/codigo.zip",
+ "sha256": "44ea47a7d8c2cb1d5883d41ba4ed1d819cc48c64da2a2754bb98ef223f97b20b",
  "tamano": 59226
 }
