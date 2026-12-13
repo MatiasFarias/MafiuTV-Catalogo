@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 12** · 77 señales · 🟢 77 · 🟡 0 · 🔴 0 · ⚪ 0
+**Catálogo versión 13** · 105 señales · 🟢 77 · 🟡 0 · 🔴 0 · ⚪ 28
 
 Última verificación: 12-12-2026 02:56 (hora de Chile) desde GitHub Actions (EE. UU.).
 
@@ -61,6 +61,11 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 17 | UChile TV | 🟢 Funciona | 10-11-2026 23:05 · Chile |  |
 | 18 | Santiago TV | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 19 | UCV TV | 🟢 Funciona | 10-11-2026 23:05 · Chile |  |
+| 40 | CDTV | ⚪ Sin verificar | — |  |
+| 41 | Deportes13 | ⚪ Sin verificar | — |  |
+| 42 | 13 Go 1 | ⚪ Sin verificar | — |  |
+| 43 | 13 Go Humor | ⚪ Sin verificar | — |  |
+| 44 | 13 Go Viajes | ⚪ Sin verificar | — |  |
 
 ### Regionales
 
@@ -84,6 +89,11 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 35 | Santa María TV | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 36 | ITV Patagonia | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 37 | Pingüino TV | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) | intermitente |
+| 50 | Puranoticia TV | ⚪ Sin verificar | — |  |
+| 51 | Sextavisión | ⚪ Sin verificar | — |  |
+| 52 | Concepción TV | ⚪ Sin verificar | — |  |
+| 53 | El 3 de Conce | ⚪ Sin verificar | — |  |
+| 54 | Osorno TV | ⚪ Sin verificar | — |  |
 
 ### Internacional
 
@@ -110,6 +120,14 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 118 | Sky News | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 119 | Bloomberg TV | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 120 | Arirang TV | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
+| 121 | Canal IPe | ⚪ Sin verificar | — |  |
+| 122 | TV Perú | ⚪ Sin verificar | — |  |
+| 123 | Once 3 | ⚪ Sin verificar | — |  |
+| 124 | Canal 26 | ⚪ Sin verificar | — |  |
+| 125 | Canal Sur | ⚪ Sin verificar | — |  |
+| 126 | Televisión Canaria | ⚪ Sin verificar | — |  |
+| 127 | TRT World | ⚪ Sin verificar | — |  |
+| 128 | CNA | ⚪ Sin verificar | — |  |
 
 ### Radios
 
@@ -135,4 +153,14 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 217 | Radio Maray | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 218 | Radio Polar | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
 | 219 | Radio Sol | 🟢 Funciona | 12-12-2026 02:56 · GitHub Actions (EE. UU.) |  |
+| 220 | Radio Corazón | ⚪ Sin verificar | — |  |
+| 221 | FM Dos | ⚪ Sin verificar | — |  |
+| 222 | Radio Imagina | ⚪ Sin verificar | — |  |
+| 223 | Los 40 | ⚪ Sin verificar | — |  |
+| 224 | Radio Romántica | ⚪ Sin verificar | — |  |
+| 225 | Radio Universo | ⚪ Sin verificar | — |  |
+| 226 | Sonar FM | ⚪ Sin verificar | — |  |
+| 227 | Radioactiva | ⚪ Sin verificar | — |  |
+| 228 | Positiva FM | ⚪ Sin verificar | — |  |
+| 229 | Radio Candela | ⚪ Sin verificar | — |  |
 <!-- estado:fin -->

@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "updated": "2026-12-12",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
@@ -626,6 +626,122 @@
    ]
   },
   {
+   "id": "cdtv",
+   "number": 40,
+   "section": "mas",
+   "name": "CDTV",
+   "subtitle": "Cámara de Diputadas y Diputados",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/cdtv.png",
+   "website": "https://www.camara.cl/prensa/television.aspx",
+   "sources": [
+    {
+     "name": "Señal IPTV de CDTV",
+     "kind": "HLS",
+     "url": "https://tls-cl.cdnz.cl/streamdiptudadosa/live/playlist.m3u8",
+     "referer": "https://www.camara.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de CDTV",
+     "kind": "WEB",
+     "url": "https://www.camara.cl/prensa/television.aspx",
+     "referer": "https://www.camara.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "d13",
+   "number": 41,
+   "section": "mas",
+   "name": "Deportes13",
+   "subtitle": "Deportes · Canal 13",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/d13.png",
+   "website": "https://www.deportes13.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Deportes13",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/13d",
+     "referer": "https://www.13.cl/",
+     "family": "dps",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Deportes13",
+     "kind": "WEB",
+     "url": "https://www.13.cl/en-vivo",
+     "referer": "https://www.13.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "13go1",
+   "number": 42,
+   "section": "mas",
+   "name": "13 Go 1",
+   "subtitle": "Series y programas de Canal 13",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/13go1.png",
+   "website": "https://www.13.cl/en-vivo",
+   "sources": [
+    {
+     "name": "Señal IPTV de 13 Go 1",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/13go1",
+     "referer": "https://www.13.cl/",
+     "family": "dps",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "13humor",
+   "number": 43,
+   "section": "mas",
+   "name": "13 Go Humor",
+   "subtitle": "Humor · Canal 13",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/13humor.png",
+   "website": "https://www.13.cl/en-vivo",
+   "sources": [
+    {
+     "name": "Señal IPTV de 13 Go Humor",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/13humor",
+     "referer": "https://www.13.cl/",
+     "family": "dps",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "13viajes",
+   "number": 44,
+   "section": "mas",
+   "name": "13 Go Viajes",
+   "subtitle": "Viajes y series · Canal 13",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/13viajes.png",
+   "website": "https://www.13.cl/en-vivo",
+   "sources": [
+    {
+     "name": "Señal IPTV de 13 Go Viajes",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/13viajes",
+     "referer": "https://www.13.cl/",
+     "family": "dps",
+     "automatic": true
+    }
+   ]
+  },
+  {
    "id": "iquiquetv",
    "number": 20,
    "section": "regional",
@@ -1124,6 +1240,146 @@
      "kind": "WEB",
      "url": "https://www.elpinguino.com/senal-online/",
      "referer": "https://www.elpinguino.com/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "puranoticia",
+   "number": 50,
+   "section": "regional",
+   "name": "Puranoticia TV",
+   "subtitle": "Valparaíso",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/puranoticia.png",
+   "website": "https://puranoticia.pnt.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Puranoticia TV",
+     "kind": "HLS",
+     "url": "https://pnt.janus.cl/playlist/stream.m3u8",
+     "referer": "https://puranoticia.pnt.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Puranoticia TV",
+     "kind": "WEB",
+     "url": "https://puranoticia.pnt.cl/",
+     "referer": "https://puranoticia.pnt.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "sextavision",
+   "number": 51,
+   "section": "regional",
+   "name": "Sextavisión",
+   "subtitle": "O'Higgins",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/sextavision.png",
+   "website": "https://www.sextavision.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Sextavisión",
+     "kind": "HLS",
+     "url": "https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8",
+     "referer": "https://www.sextavision.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Sextavisión",
+     "kind": "WEB",
+     "url": "https://www.sextavision.cl/",
+     "referer": "https://www.sextavision.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "concepciontv",
+   "number": 52,
+   "section": "regional",
+   "name": "Concepción TV",
+   "subtitle": "Biobío",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/concepciontv.png",
+   "website": "https://concepciontv.cl/en-vivo/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Concepción TV",
+     "kind": "HLS",
+     "url": "https://stream.blserver.cl/hls/ctv/index.m3u8",
+     "referer": "https://concepciontv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Concepción TV",
+     "kind": "WEB",
+     "url": "https://concepciontv.cl/en-vivo/",
+     "referer": "https://concepciontv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "el3deconce",
+   "number": 53,
+   "section": "regional",
+   "name": "El 3 de Conce",
+   "subtitle": "Biobío",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/el3deconce.png",
+   "website": "https://el3deconce.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de El 3 de Conce",
+     "kind": "HLS",
+     "url": "https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8",
+     "referer": "https://el3deconce.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de El 3 de Conce",
+     "kind": "WEB",
+     "url": "https://el3deconce.cl/",
+     "referer": "https://el3deconce.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "osornotv",
+   "number": 54,
+   "section": "regional",
+   "name": "Osorno TV",
+   "subtitle": "Los Lagos",
+   "radio": false,
+   "logo": "",
+   "website": "https://osornotv.cl/envivo.html",
+   "sources": [
+    {
+     "name": "Señal IPTV de Osorno TV",
+     "kind": "HLS",
+     "url": "https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8",
+     "referer": "https://osornotv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Osorno TV",
+     "kind": "WEB",
+     "url": "https://osornotv.cl/envivo.html",
+     "referer": "https://osornotv.cl/",
      "family": "web",
      "automatic": false
     }
@@ -1718,6 +1974,230 @@
    ]
   },
   {
+   "id": "canalipe",
+   "number": 121,
+   "section": "internacional",
+   "name": "Canal IPe",
+   "subtitle": "Perú · infantil y cultural",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/canalipe.png",
+   "website": "https://www.irtpplay.gob.pe/canalipe/envivo",
+   "sources": [
+    {
+     "name": "Señal en vivo de Canal IPe",
+     "kind": "HLS",
+     "url": "https://cdnhd.iblups.net/hls/3f2cb1658d114f2693eff18d83199e677.m3u8",
+     "referer": "https://irtp-player.iblups.net/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Canal IPe",
+     "kind": "WEB",
+     "url": "https://www.irtpplay.gob.pe/canalipe/envivo",
+     "referer": "https://www.irtpplay.gob.pe/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "tvperu",
+   "number": 122,
+   "section": "internacional",
+   "name": "TV Perú",
+   "subtitle": "Perú · español",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/tvperu.png",
+   "website": "https://www.irtpplay.gob.pe/tvperu/envivo",
+   "sources": [
+    {
+     "name": "Señal en vivo de TV Perú",
+     "kind": "HLS",
+     "url": "https://cdnhd.iblups.net/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8",
+     "referer": "https://irtp-player.iblups.net/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de TV Perú",
+     "kind": "WEB",
+     "url": "https://www.irtpplay.gob.pe/tvperu/envivo",
+     "referer": "https://www.irtpplay.gob.pe/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "once3",
+   "number": 123,
+   "section": "internacional",
+   "name": "Once 3",
+   "subtitle": "México · señal digital",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/once3.png",
+   "website": "https://canalonce.mx/en-vivo",
+   "sources": [
+    {
+     "name": "Señal en vivo de Once 3",
+     "kind": "HLS",
+     "url": "https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8",
+     "referer": "https://canalonce.mx/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Once 3",
+     "kind": "WEB",
+     "url": "https://canalonce.mx/en-vivo",
+     "referer": "https://canalonce.mx/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "canal26",
+   "number": 124,
+   "section": "internacional",
+   "name": "Canal 26",
+   "subtitle": "Argentina · español",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/canal26.png",
+   "website": "https://www.canal26.com/canal26-en-vivo/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Canal 26",
+     "kind": "HLS",
+     "url": "https://g1.proy-slo.transport.edge-access.net/a05/ngrp:canal26-100188_all/Playlist.m3u8?sense=true",
+     "referer": "https://vmf.edge-apps.net/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Canal 26",
+     "kind": "WEB",
+     "url": "https://www.canal26.com/canal26-en-vivo/",
+     "referer": "https://www.canal26.com/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "canalsur",
+   "number": 125,
+   "section": "internacional",
+   "name": "Canal Sur",
+   "subtitle": "España · español",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/canalsur.png",
+   "website": "https://www.canalsurmas.es/videos/131772-canal-sur-andalucia",
+   "sources": [
+    {
+     "name": "Señal en vivo de Canal Sur",
+     "kind": "HLS",
+     "url": "https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8",
+     "referer": "https://www.canalsurmas.es/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Canal Sur",
+     "kind": "WEB",
+     "url": "https://www.canalsurmas.es/videos/131772-canal-sur-andalucia",
+     "referer": "https://www.canalsurmas.es/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "tvcanaria",
+   "number": 126,
+   "section": "internacional",
+   "name": "Televisión Canaria",
+   "subtitle": "España · español",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/tvcanaria.png",
+   "website": "https://rtvc.es/en-directo/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Televisión Canaria",
+     "kind": "HLS",
+     "url": "https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8",
+     "referer": "https://cdnapi.codev8.net/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Televisión Canaria",
+     "kind": "WEB",
+     "url": "https://rtvc.es/en-directo/",
+     "referer": "https://rtvc.es/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "trtworld",
+   "number": 127,
+   "section": "internacional",
+   "name": "TRT World",
+   "subtitle": "Turquía · inglés",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/trtworld.png",
+   "website": "https://www.trtworld.com/live",
+   "sources": [
+    {
+     "name": "Señal en vivo de TRT World",
+     "kind": "HLS",
+     "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+     "referer": "https://www.trtworld.com/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de TRT World",
+     "kind": "WEB",
+     "url": "https://www.trtworld.com/live",
+     "referer": "https://www.trtworld.com/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "cna",
+   "number": 128,
+   "section": "internacional",
+   "name": "CNA",
+   "subtitle": "Singapur · inglés",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/cna.png",
+   "website": "https://www.channelnewsasia.com/watch",
+   "sources": [
+    {
+     "name": "Señal en vivo de CNA",
+     "kind": "HLS",
+     "url": "https://mediacorp-nca-prod-videos-bclive.akamaized.net/6379472319112/ap-southeast-1/6057994443001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGE2ODB1LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjA1Nzk5NDQ0MzAwMSIsImVobiI6Im1lZGlhY29ycC1uY2EtcHJvZC12aWRlb3MtYmNsaXZlLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYwNTc5OTQ0NDMwMDEiXSwianRpIjoiNjM3OTQ3MjMxOTExMiJ9.Cw77amOc6efNO32Sw9nD0SOhjQUc5ewKN8ZWJOPt15Y/playlist-hls.m3u8",
+     "referer": "https://www.channelnewsasia.com/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de CNA",
+     "kind": "WEB",
+     "url": "https://www.channelnewsasia.com/watch",
+     "referer": "https://www.channelnewsasia.com/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
    "id": "cooperativa",
    "number": 200,
    "section": "radio",
@@ -2192,6 +2672,214 @@
      "kind": "AUDIO",
      "url": "https://us9.maindigitalstream.com/ssl/7389",
      "referer": "https://radiosol.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "corazon",
+   "number": 220,
+   "section": "radio",
+   "name": "Radio Corazón",
+   "subtitle": "Música popular · 101.3 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/corazon.png",
+   "website": "https://envivo.corazon.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Radio Corazón",
+     "kind": "AUDIO",
+     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/CORAZON.mp3",
+     "referer": "https://envivo.corazon.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "fmdos",
+   "number": 221,
+   "section": "radio",
+   "name": "FM Dos",
+   "subtitle": "Música romántica · 98.5 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/fmdos.png",
+   "website": "https://www.fmdos.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de FM Dos",
+     "kind": "AUDIO",
+     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/FMDOS.mp3",
+     "referer": "https://www.fmdos.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "imagina",
+   "number": 222,
+   "section": "radio",
+   "name": "Radio Imagina",
+   "subtitle": "Éxitos de siempre · 88.1 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/imagina.png",
+   "website": "https://envivo.radioimagina.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Radio Imagina",
+     "kind": "AUDIO",
+     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/IMAGINA.mp3",
+     "referer": "https://envivo.radioimagina.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "los40",
+   "number": 223,
+   "section": "radio",
+   "name": "Los 40",
+   "subtitle": "Éxitos actuales · 101.7 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/los40.png",
+   "website": "https://envivo.los40.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Los 40",
+     "kind": "AUDIO",
+     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILE.mp3",
+     "referer": "https://envivo.los40.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "romantica",
+   "number": 224,
+   "section": "radio",
+   "name": "Radio Romántica",
+   "subtitle": "Música romántica · 104.1 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/romantica.png",
+   "website": "https://www.romantica.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Radio Romántica",
+     "kind": "AUDIO",
+     "url": "https://mdstrm.com/audio/639b78f7ff35df084fa7f964/icecast.audio",
+     "referer": "https://www.romantica.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Video del estudio",
+     "kind": "HLS",
+     "url": "https://mdstrm.com/live-stream-playlist/63a0674c1137d408b45d4821.m3u8",
+     "referer": "https://www.romantica.cl/",
+     "family": "",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "universo",
+   "number": 225,
+   "section": "radio",
+   "name": "Radio Universo",
+   "subtitle": "Clásicos · 93.7 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/universo.png",
+   "website": "https://universo.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Radio Universo",
+     "kind": "AUDIO",
+     "url": "https://redirector.dps.live/universo/aac/icecast.audio",
+     "referer": "https://universo.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "sonar",
+   "number": 226,
+   "section": "radio",
+   "name": "Sonar FM",
+   "subtitle": "Rock · 105.3 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/sonar.png",
+   "website": "https://sonarfm.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Sonar FM",
+     "kind": "AUDIO",
+     "url": "https://mdstrm.com/audio/5c915724519bce27671c4d15/icecast.audio",
+     "referer": "https://sonarfm.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "activa",
+   "number": 227,
+   "section": "radio",
+   "name": "Radioactiva",
+   "subtitle": "Música urbana · 92.5 FM",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/activa.png",
+   "website": "https://envivo.radioactiva.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Radioactiva",
+     "kind": "AUDIO",
+     "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/ACTIVA.mp3",
+     "referer": "https://envivo.radioactiva.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "positiva",
+   "number": 228,
+   "section": "radio",
+   "name": "Positiva FM",
+   "subtitle": "Música",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/positiva.png",
+   "website": "https://www.positivafm.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Positiva FM",
+     "kind": "AUDIO",
+     "url": "https://redirector.dps.live/positiva/aac/icecast.audio",
+     "referer": "https://www.positivafm.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "candela",
+   "number": 229,
+   "section": "radio",
+   "name": "Radio Candela",
+   "subtitle": "Música",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/candela.png",
+   "website": "https://www.radiocandela.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de Radio Candela",
+     "kind": "HLS",
+     "url": "https://redirector.rudo.video/hls-audio/33bdcde6d13173cbf9b4d5a9b2627384/candela/candela.smil/playlist.m3u8",
+     "referer": "https://www.radiocandela.cl/",
      "family": "",
      "automatic": true
     }
