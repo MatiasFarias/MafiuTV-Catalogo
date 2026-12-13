@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 13** · 105 señales · 🟢 104 · 🟡 0 · 🔴 1 · ⚪ 0
+**Catálogo versión 14** · 105 señales · 🟢 104 · 🟡 0 · 🔴 1 · ⚪ 0
 
 Última verificación: 13-12-2026 01:35 (hora de Chile) desde GitHub Actions (EE. UU.).
 
