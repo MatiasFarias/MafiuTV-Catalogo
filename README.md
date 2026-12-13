@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 18** · 120 señales · 🟢 118 · 🟡 0 · 🔴 2 · ⚪ 0
+**Catálogo versión 19** · 125 señales · 🟢 118 · 🟡 0 · 🔴 2 · ⚪ 5
 
 Última verificación: 13-12-2026 19:09 (hora de Chile) desde Chile.
 
@@ -68,6 +68,8 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 44 | 13 Go Viajes | 🟢 Funciona | 13-12-2026 19:09 · Chile |  |
 | 45 | Teletrak | 🟢 Funciona | 13-12-2026 19:09 · Chile |  |
 | 46 | UCV TV 2 | 🟢 Funciona | 13-12-2026 19:09 · Chile |  |
+| 47 | EPA TV | ⚪ Sin verificar | — |  |
+| 48 | La Comarca TV | ⚪ Sin verificar | — |  |
 
 ### Regionales
 
@@ -109,6 +111,9 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 65 | Calbuco Net | 🟢 Funciona | 13-12-2026 19:09 · Chile |  |
 | 66 | Canal 11 Aysén | 🟢 Funciona | 13-12-2026 19:09 · Chile |  |
 | 67 | SurTV | 🟢 Funciona | 13-12-2026 19:09 · Chile |  |
+| 68 | Uniregión | ⚪ Sin verificar | — |  |
+| 69 | ADA TV | ⚪ Sin verificar | — |  |
+| 70 | Caldera Visión | ⚪ Sin verificar | — |  |
 
 ### Internacional
 

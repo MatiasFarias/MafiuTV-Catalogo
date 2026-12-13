@@ -1,5 +1,5 @@
 {
- "version": 18,
+ "version": 19,
  "updated": "2026-12-13",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
@@ -792,6 +792,62 @@
      "kind": "WEB",
      "url": "https://ucvtv.cl/",
      "referer": "https://ucvtv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "epatv",
+   "number": 47,
+   "section": "mas",
+   "name": "EPA TV",
+   "subtitle": "Canal en streaming",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/epatv.png",
+   "website": "https://epatv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de EPA TV",
+     "kind": "HLS",
+     "url": "https://v4.tustreaming.cl:2020/hls/edusauriotv/edusauriotv.m3u8",
+     "referer": "https://epatv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de EPA TV",
+     "kind": "WEB",
+     "url": "https://epatv.cl/",
+     "referer": "https://epatv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "lacomarca",
+   "number": 48,
+   "section": "mas",
+   "name": "La Comarca TV",
+   "subtitle": "Canal comunitario en streaming",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/lacomarca.png",
+   "website": "https://sites.google.com/view/sitio-la-comarca/inicio",
+   "sources": [
+    {
+     "name": "Señal IPTV de La Comarca TV",
+     "kind": "HLS",
+     "url": "https://v2.tustreaming.cl/lcomarcatv/index.m3u8",
+     "referer": "https://sites.google.com/view/sitio-la-comarca/inicio",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de La Comarca TV",
+     "kind": "WEB",
+     "url": "https://sites.google.com/view/sitio-la-comarca/inicio",
+     "referer": "https://sites.google.com/view/sitio-la-comarca/inicio",
      "family": "web",
      "automatic": false
     }
@@ -1800,6 +1856,90 @@
      "kind": "WEB",
      "url": "https://surtv.cl/",
      "referer": "https://surtv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "uniregion",
+   "number": 68,
+   "section": "regional",
+   "name": "Uniregión",
+   "subtitle": "O'Higgins · Santa Cruz",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/uniregion.png",
+   "website": "https://uniregion.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Uniregión",
+     "kind": "HLS",
+     "url": "https://5ff3d9babae13.streamlock.net/ubyecbxnfd/ubyecbxnfd/playlist.m3u8",
+     "referer": "https://uniregion.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Uniregión",
+     "kind": "WEB",
+     "url": "https://uniregion.cl/en-vivo/",
+     "referer": "https://uniregion.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "adatv",
+   "number": 69,
+   "section": "regional",
+   "name": "ADA TV",
+   "subtitle": "Biobío",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/adatv.png",
+   "website": "https://adatv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de ADA TV",
+     "kind": "HLS",
+     "url": "https://v4.tustreaming.cl:19360/adatvchile/adatvchile.m3u8",
+     "referer": "https://adatv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de ADA TV",
+     "kind": "WEB",
+     "url": "https://adatv.cl/",
+     "referer": "https://adatv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "calderavision",
+   "number": 70,
+   "section": "regional",
+   "name": "Caldera Visión",
+   "subtitle": "Atacama · Caldera, radio con video",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/calderavision.png",
+   "website": "https://www.calderavision.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Caldera Visión",
+     "kind": "HLS",
+     "url": "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8",
+     "referer": "https://www.calderavision.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Caldera Visión",
+     "kind": "WEB",
+     "url": "https://www.calderavision.cl/",
+     "referer": "https://www.calderavision.cl/",
      "family": "web",
      "automatic": false
     }
