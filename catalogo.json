@@ -1,5 +1,5 @@
 {
- "version": 16,
+ "version": 17,
  "updated": "2026-12-13",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
@@ -1477,7 +1477,7 @@
    "subtitle": "España · español",
    "radio": false,
    "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/tve-int.png",
-   "website": "https://www.rtve.es/play/directos/",
+   "website": "https://www.rtve.es/play/tve-internacional/",
    "sources": [
     {
      "name": "Señal en vivo de TVE Internacional",
@@ -1490,7 +1490,7 @@
     {
      "name": "Sitio oficial de TVE Internacional",
      "kind": "WEB",
-     "url": "https://www.rtve.es/play/directos/",
+     "url": "https://www.rtve.es/play/tve-internacional/",
      "referer": "https://www.rtve.es/",
      "family": "web",
      "automatic": false
@@ -1645,21 +1645,21 @@
    "subtitle": "México · español",
    "radio": false,
    "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/canal22.png",
-   "website": "https://www.canal22.org.mx/",
+   "website": "https://canal22.org.mx/",
    "sources": [
     {
      "name": "Señal en vivo de Canal 22",
      "kind": "HLS",
      "url": "https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8",
-     "referer": "https://www.canal22.org.mx/",
+     "referer": "https://canal22.org.mx/",
      "family": "",
      "automatic": true
     },
     {
      "name": "Sitio oficial de Canal 22",
      "kind": "WEB",
-     "url": "https://www.canal22.org.mx/",
-     "referer": "https://www.canal22.org.mx/",
+     "url": "https://canal22.org.mx/",
+     "referer": "https://canal22.org.mx/",
      "family": "web",
      "automatic": false
     }

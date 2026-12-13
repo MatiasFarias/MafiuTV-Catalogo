@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 16** · 105 señales · 🟢 104 · 🟡 0 · 🔴 1 · ⚪ 0
+**Catálogo versión 17** · 105 señales · 🟢 103 · 🟡 0 · 🔴 1 · ⚪ 1
 
 Última verificación: 13-12-2026 01:35 (hora de Chile) desde GitHub Actions (EE. UU.).
 
@@ -108,7 +108,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 106 | teleSUR | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 107 | Señal Colombia | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 108 | Canal Once | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
-| 109 | Canal 22 | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
+| 109 | Canal 22 | ⚪ Sin verificar | — |  |
 | 110 | TV UNAM | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 111 | Ecuador TV | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 112 | Paraguay TV | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
