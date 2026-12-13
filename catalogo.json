@@ -1,5 +1,5 @@
 {
- "version": 17,
+ "version": 18,
  "updated": "2026-12-13",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
@@ -742,6 +742,62 @@
    ]
   },
   {
+   "id": "teletrak",
+   "number": 45,
+   "section": "mas",
+   "name": "Teletrak",
+   "subtitle": "Hípica chilena en vivo",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/teletrak.png",
+   "website": "https://teletrak.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Teletrak",
+     "kind": "HLS",
+     "url": "https://teletraktv.janus.cl/playlist/stream.m3u8",
+     "referer": "https://teletrak.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Teletrak",
+     "kind": "WEB",
+     "url": "https://teletraktv.janus.cl/player2/player_teletrak.html",
+     "referer": "https://teletrak.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "ucvtv2",
+   "number": 46,
+   "section": "mas",
+   "name": "UCV TV 2",
+   "subtitle": "Segunda señal de UCV TV",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/ucvtv2.png",
+   "website": "https://ucvtv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de UCV TV 2",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/ucvtveventos",
+     "referer": "https://ucvtv.cl/",
+     "family": "dps",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de UCV TV 2",
+     "kind": "WEB",
+     "url": "https://ucvtv.cl/",
+     "referer": "https://ucvtv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
    "id": "iquiquetv",
    "number": 20,
    "section": "regional",
@@ -1380,6 +1436,370 @@
      "kind": "WEB",
      "url": "https://osornotv.cl/envivo.html",
      "referer": "https://osornotv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "atnoticias",
+   "number": 55,
+   "section": "regional",
+   "name": "Atacama Noticias",
+   "subtitle": "Atacama",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/atnoticias.png",
+   "website": "https://www.atacamanoticias.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Atacama Noticias",
+     "kind": "HLS",
+     "url": "https://v2.tustreaming.cl/atacamanoticias/index.m3u8",
+     "referer": "https://www.atacamanoticias.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Atacama Noticias",
+     "kind": "WEB",
+     "url": "https://www.atacamanoticias.cl/",
+     "referer": "https://www.atacamanoticias.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "miradiotv",
+   "number": 56,
+   "section": "regional",
+   "name": "Mi Radio TV",
+   "subtitle": "Coquimbo",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/miradiotv.png",
+   "website": "https://www.miradiotv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Mi Radio TV",
+     "kind": "HLS",
+     "url": "https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8",
+     "referer": "https://www.miradiotv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Mi Radio TV",
+     "kind": "WEB",
+     "url": "https://www.miradiotv.cl/",
+     "referer": "https://www.miradiotv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "versotv",
+   "number": 57,
+   "section": "regional",
+   "name": "Verso TV",
+   "subtitle": "Coquimbo · cultural",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/versotv.png",
+   "website": "https://versotv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Verso TV",
+     "kind": "HLS",
+     "url": "https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8",
+     "referer": "https://versotv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Verso TV",
+     "kind": "WEB",
+     "url": "https://versotv.cl/",
+     "referer": "https://versotv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "olitv",
+   "number": 58,
+   "section": "regional",
+   "name": "Oli TV",
+   "subtitle": "Valparaíso · Limache",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/olitv.png",
+   "website": "https://olitv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Oli TV",
+     "kind": "HLS",
+     "url": "https://v4.tustreaming.cl:2020/hls/retroplaytv/retroplaytv.m3u8",
+     "referer": "https://olitv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Oli TV",
+     "kind": "WEB",
+     "url": "https://olitv.cl/",
+     "referer": "https://olitv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "pichilemutv",
+   "number": 59,
+   "section": "regional",
+   "name": "Pichilemu TV",
+   "subtitle": "O'Higgins",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/pichilemutv.png",
+   "website": "https://pichilemutv.org/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Pichilemu TV",
+     "kind": "HLS",
+     "url": "https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8",
+     "referer": "https://pichilemutv.org/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Pichilemu TV",
+     "kind": "WEB",
+     "url": "https://pichilemutv.org/",
+     "referer": "https://pichilemutv.org/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "tvosanvicente",
+   "number": 60,
+   "section": "regional",
+   "name": "TVO San Vicente",
+   "subtitle": "O'Higgins",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/tvosanvicente.png",
+   "website": "https://www.tvosanvicente.cl/envivo/",
+   "sources": [
+    {
+     "name": "Señal IPTV de TVO San Vicente",
+     "kind": "HLS",
+     "url": "https://5ff3d9babae13.streamlock.net/8014/8014/playlist.m3u8",
+     "referer": "https://www.tvosanvicente.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de TVO San Vicente",
+     "kind": "WEB",
+     "url": "https://www.tvosanvicente.cl/envivo/",
+     "referer": "https://www.tvosanvicente.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "utv",
+   "number": 61,
+   "section": "regional",
+   "name": "UTV",
+   "subtitle": "Maule · San Clemente",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/utv.png",
+   "website": "https://utv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de UTV",
+     "kind": "HLS",
+     "url": "https://v2.tustreaming.cl/utv/index.m3u8",
+     "referer": "https://utv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de UTV",
+     "kind": "WEB",
+     "url": "https://utv.cl/",
+     "referer": "https://utv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "canal30",
+   "number": 62,
+   "section": "regional",
+   "name": "Canal 30",
+   "subtitle": "Maule · Loncomilla",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/canal30.png",
+   "website": "https://canal30.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Canal 30",
+     "kind": "HLS",
+     "url": "https://v2.tustreaming.cl/canal30loncomilla/index.m3u8",
+     "referer": "https://canal30.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Canal 30",
+     "kind": "WEB",
+     "url": "https://canal30.cl/",
+     "referer": "https://canal30.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "sannicolastv",
+   "number": 63,
+   "section": "regional",
+   "name": "San Nicolás TV",
+   "subtitle": "Ñuble",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/sannicolastv.png",
+   "website": "https://sannicolastv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de San Nicolás TV",
+     "kind": "HLS",
+     "url": "https://v4.tustreaming.cl/sannicolastv/index.m3u8",
+     "referer": "https://sannicolastv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de San Nicolás TV",
+     "kind": "WEB",
+     "url": "https://sannicolastv.cl/",
+     "referer": "https://sannicolastv.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "tvinet",
+   "number": 64,
+   "section": "regional",
+   "name": "Tvinet",
+   "subtitle": "Los Lagos · Osorno",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/tvinet.png",
+   "website": "https://tvinet.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Tvinet",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/inet2",
+     "referer": "https://tvinet.cl/",
+     "family": "dps",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Tvinet",
+     "kind": "WEB",
+     "url": "https://tvinet.cl/",
+     "referer": "https://tvinet.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "calbuconet",
+   "number": 65,
+   "section": "regional",
+   "name": "Calbuco Net",
+   "subtitle": "Los Lagos · Calbuco",
+   "radio": false,
+   "logo": "",
+   "website": "https://calbuconet.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Calbuco Net",
+     "kind": "HLS",
+     "url": "https://videostream.chileservidores.com:8081/chiloe5/index.m3u8",
+     "referer": "https://calbuconet.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Calbuco Net",
+     "kind": "WEB",
+     "url": "https://calbuconet.cl/",
+     "referer": "https://calbuconet.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "canal11aysen",
+   "number": 66,
+   "section": "regional",
+   "name": "Canal 11 Aysén",
+   "subtitle": "Aysén",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/canal11aysen.png",
+   "website": "https://canal11aysen.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Canal 11 Aysén",
+     "kind": "HLS",
+     "url": "https://v2.tustreaming.cl/canal11aysen/index.m3u8",
+     "referer": "https://canal11aysen.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de Canal 11 Aysén",
+     "kind": "WEB",
+     "url": "https://canal11aysen.cl/",
+     "referer": "https://canal11aysen.cl/",
+     "family": "web",
+     "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "surtv",
+   "number": 67,
+   "section": "regional",
+   "name": "SurTV",
+   "subtitle": "Magallanes",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/surtv.png",
+   "website": "https://surtv.cl/",
+   "sources": [
+    {
+     "name": "Señal IPTV de SurTV",
+     "kind": "HLS",
+     "url": "https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8",
+     "referer": "https://surtv.cl/",
+     "family": "",
+     "automatic": true
+    },
+    {
+     "name": "Sitio oficial de SurTV",
+     "kind": "WEB",
+     "url": "https://surtv.cl/",
+     "referer": "https://surtv.cl/",
      "family": "web",
      "automatic": false
     }
@@ -2517,6 +2937,14 @@
      "url": "https://mdstrm.com/live-stream-playlist/63a06468117f42713374addd.m3u8",
      "referer": "https://www.carolina.cl/",
      "family": "",
+     "automatic": false
+    },
+    {
+     "name": "Carolina TV",
+     "kind": "RUDO",
+     "url": "https://rudo.video/live/carolinatv2",
+     "referer": "https://www.carolina.cl/",
+     "family": "dps",
      "automatic": false
     }
    ]

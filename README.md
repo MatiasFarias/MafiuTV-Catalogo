@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 17** · 105 señales · 🟢 103 · 🟡 0 · 🔴 1 · ⚪ 1
+**Catálogo versión 18** · 120 señales · 🟢 103 · 🟡 0 · 🔴 1 · ⚪ 16
 
 Última verificación: 13-12-2026 01:35 (hora de Chile) desde GitHub Actions (EE. UU.).
 
@@ -66,6 +66,8 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 42 | 13 Go 1 | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 43 | 13 Go Humor | 🟢 Funciona | 12-12-2026 21:20 · Chile |  |
 | 44 | 13 Go Viajes | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) | intermitente |
+| 45 | Teletrak | ⚪ Sin verificar | — |  |
+| 46 | UCV TV 2 | ⚪ Sin verificar | — |  |
 
 ### Regionales
 
@@ -94,6 +96,19 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 52 | Concepción TV | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 53 | El 3 de Conce | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
 | 54 | Osorno TV | 🟢 Funciona | 13-12-2026 01:35 · GitHub Actions (EE. UU.) |  |
+| 55 | Atacama Noticias | ⚪ Sin verificar | — |  |
+| 56 | Mi Radio TV | ⚪ Sin verificar | — |  |
+| 57 | Verso TV | ⚪ Sin verificar | — |  |
+| 58 | Oli TV | ⚪ Sin verificar | — |  |
+| 59 | Pichilemu TV | ⚪ Sin verificar | — |  |
+| 60 | TVO San Vicente | ⚪ Sin verificar | — |  |
+| 61 | UTV | ⚪ Sin verificar | — |  |
+| 62 | Canal 30 | ⚪ Sin verificar | — |  |
+| 63 | San Nicolás TV | ⚪ Sin verificar | — |  |
+| 64 | Tvinet | ⚪ Sin verificar | — |  |
+| 65 | Calbuco Net | ⚪ Sin verificar | — |  |
+| 66 | Canal 11 Aysén | ⚪ Sin verificar | — |  |
+| 67 | SurTV | ⚪ Sin verificar | — |  |
 
 ### Internacional
 
