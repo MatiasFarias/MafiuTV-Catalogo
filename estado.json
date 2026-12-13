@@ -7,7 +7,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "13humor|RUDO|https://rudo.video/live/13humor|https://www.13.cl/": {
@@ -17,7 +17,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "13viajes|RUDO|https://rudo.video/live/13viajes|https://www.13.cl/": {
@@ -27,7 +27,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "13|RUDO|https://rudo.video/live/c13|https://www.13.cl/": {
@@ -37,7 +37,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "13|WEB|https://rudo.video/live/c13?autostart=1&unmute=1|https://www.13.cl/": {
@@ -47,7 +47,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "13|WEB|https://www.13.cl/en-vivo|https://www.13.cl/": {
@@ -57,7 +57,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "24|HLS|https://mdstrm.com/live-stream-playlist/57d1a22064f5d85712b20dab.m3u8|https://www.24horas.cl/": {
@@ -67,7 +67,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "24|WEB|https://www.24horas.cl/envivo|https://www.24horas.cl/": {
@@ -77,7 +77,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "activa|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/ACTIVA.mp3|https://envivo.radioactiva.cl/": {
@@ -87,7 +87,27 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "adatv|HLS|https://v4.tustreaming.cl:19360/adatvchile/adatvchile.m3u8|https://adatv.cl/": {
+   "ok": true,
+   "paso": "segmento",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "adatv|WEB|https://adatv.cl/|https://adatv.cl/": {
+   "ok": true,
+   "paso": "pagina",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "adn|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/ADN.mp3|https://www.adnradio.cl/": {
@@ -97,7 +117,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "adn|RUDO|https://rudo.video/live/adntv|https://www.adnradio.cl/": {
@@ -107,7 +127,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "agricultura|HLS|https://hls-audio-cl-1-isp.dps.live/agricultura/gotardis/audio/now/livestream1.m3u8|https://www.radioagricultura.cl/": {
@@ -117,7 +137,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "agricultura|RUDO|https://rudo.video/live/921tv|https://www.radioagricultura.cl/": {
@@ -127,7 +147,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "aljazeera|HLS|https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8|https://www.aljazeera.com/": {
@@ -137,7 +157,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "aljazeera|WEB|https://www.aljazeera.com/video/live|https://www.aljazeera.com/": {
@@ -147,7 +167,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "arirang|HLS|https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8|https://www.arirang.com/": {
@@ -157,7 +177,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "arirang|WEB|https://www.arirang.com/live|https://www.arirang.com/": {
@@ -167,7 +187,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "atnoticias|HLS|https://v2.tustreaming.cl/atacamanoticias/index.m3u8|https://www.atacamanoticias.cl/": {
@@ -177,7 +197,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "atnoticias|WEB|https://www.atacamanoticias.cl/|https://www.atacamanoticias.cl/": {
@@ -187,7 +207,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "atv|HLS|https://redirector.dps.live/hls/atv/playlist.m3u8|https://www.antofagasta.tv/": {
@@ -197,7 +217,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "atv|WEB|https://www.antofagasta.tv/|https://www.antofagasta.tv/": {
@@ -207,7 +227,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "bbtv|RUDO|https://rudo.video/live/bbtv|https://www.biobiochile.cl/": {
@@ -217,7 +237,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "bbtv|WEB|https://www.biobiochile.cl/biobiotv/|https://www.biobiochile.cl/": {
@@ -227,7 +247,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "beethoven|HLS|https://unlimited3-cl.dps.live/beethovenfm/gotardis/audio/now/livestream1.m3u8|https://www.beethovenfm.cl/": {
@@ -237,7 +257,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "biobioconce|AUDIO|https://redirector.dps.live/biobioconcepcion/aac/icecast.audio|https://vivo.biobiochile.cl/": {
@@ -247,7 +267,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "biobio|AUDIO|https://redirector.dps.live/biobiosantiago/aac/icecast.audio|https://vivo.biobiochile.cl/": {
@@ -257,7 +277,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "biobio|RUDO|https://rudo.video/live/bbtv|https://vivo.biobiochile.cl/": {
@@ -267,7 +287,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "bloomberg|HLS|https://dai.google.com/linear/hls/event/k-VHR5unRdusBDqoXAuB0Q/master.m3u8|https://www.bloomberg.com/": {
@@ -277,7 +297,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "bloomberg|WEB|https://www.bloomberg.com/live/us|https://www.bloomberg.com/": {
@@ -287,7 +307,7 @@
    "detalle": " Bloomberg - Are you a robot? @font-face { font-family: BWHaasGroteskWeb; font-display: swap; font-weight: 400; font-style: normal; src: url('https://assets.bwb",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "calbuconet|HLS|https://videostream.chileservidores.com:8081/chiloe5/index.m3u8|https://calbuconet.cl/": {
@@ -297,7 +317,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "calbuconet|WEB|https://calbuconet.cl/|https://calbuconet.cl/": {
@@ -307,7 +327,27 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "calderavision|HLS|https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8|https://www.calderavision.cl/": {
+   "ok": true,
+   "paso": "segmento",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "calderavision|WEB|https://www.calderavision.cl/|https://www.calderavision.cl/": {
+   "ok": true,
+   "paso": "pagina",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal11aysen|HLS|https://v2.tustreaming.cl/canal11aysen/index.m3u8|https://canal11aysen.cl/": {
@@ -317,7 +357,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal11aysen|WEB|https://canal11aysen.cl/|https://canal11aysen.cl/": {
@@ -327,7 +367,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal22|HLS|https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8|https://canal22.org.mx/": {
@@ -337,7 +377,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal22|WEB|https://canal22.org.mx/|https://canal22.org.mx/": {
@@ -347,7 +387,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal26|HLS|https://g1.proy-slo.transport.edge-access.net/a05/ngrp:canal26-100188_all/Playlist.m3u8?sense=true|https://vmf.edge-apps.net/": {
@@ -357,7 +397,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal26|WEB|https://www.canal26.com/canal26-en-vivo/|https://www.canal26.com/": {
@@ -367,7 +407,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal2sa|RUDO|https://rudo.video/live/canal2|https://cablenoticias.cl/": {
@@ -377,7 +417,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal2sa|WEB|https://cablenoticias.cl/|https://cablenoticias.cl/": {
@@ -387,7 +427,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal30|HLS|https://v2.tustreaming.cl/canal30loncomilla/index.m3u8|https://canal30.cl/": {
@@ -397,7 +437,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal30|WEB|https://canal30.cl/|https://canal30.cl/": {
@@ -407,7 +447,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal9|RUDO|https://rudo.video/live/c9|https://www.canal9.cl/": {
@@ -417,7 +457,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canal9|WEB|https://www.canal9.cl/|https://www.canal9.cl/": {
@@ -427,7 +467,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canalipe|HLS|https://cdnhd.iblups.net/hls/3f2cb1658d114f2693eff18d83199e677.m3u8|https://irtp-player.iblups.net/": {
@@ -437,7 +477,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canalipe|WEB|https://www.irtpplay.gob.pe/canalipe/envivo|https://www.irtpplay.gob.pe/": {
@@ -447,7 +487,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canalonce|HLS|https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8|https://canalonce.mx/": {
@@ -457,7 +497,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canalonce|WEB|https://canalonce.mx/en-vivo-on-mexico|https://canalonce.mx/": {
@@ -467,7 +507,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canalsur|HLS|https://live-24-canalsur.interactvty.pro/9bb0f4edcb8946e79f5017ddca6c02b0/74cdbd1b401a7598ab8f3e9b5652c9909daa60dd4f6f96f28396a3f1cfd926f2.m3u8|https://www.canalsurmas.es/": {
@@ -477,7 +517,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "canalsur|WEB|https://www.canalsurmas.es/videos/131772-canal-sur-andalucia|https://www.canalsurmas.es/": {
@@ -487,7 +527,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "candela|HLS|https://redirector.rudo.video/hls-audio/33bdcde6d13173cbf9b4d5a9b2627384/candela/candela.smil/playlist.m3u8|https://www.radiocandela.cl/": {
@@ -497,7 +537,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "carolina|AUDIO|https://mdstrm.com/audio/637f68ddce4b1208597d8a86/icecast.audio|https://www.carolina.cl/": {
@@ -507,7 +547,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "carolina|HLS|https://mdstrm.com/live-stream-playlist/63a06468117f42713374addd.m3u8|https://www.carolina.cl/": {
@@ -517,7 +557,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "carolina|RUDO|https://rudo.video/live/carolinatv2|https://www.carolina.cl/": {
@@ -527,7 +567,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cbsnews|HLS|https://news20e7hhcb.airspace-cdn.cbsivideo.com/index.m3u8|https://www.cbsnews.com/": {
@@ -537,7 +577,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cbsnews|WEB|https://www.cbsnews.com/live/|https://www.cbsnews.com/": {
@@ -547,7 +587,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cdtv|HLS|https://tls-cl.cdnz.cl/streamdiptudadosa/live/playlist.m3u8|https://www.camara.cl/": {
@@ -557,7 +597,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cdtv|WEB|https://www.camara.cl/prensa/television.aspx|https://www.camara.cl/": {
@@ -567,7 +607,7 @@
    "detalle": " Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-syst",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "chvn|RUDO|https://rudo.video/live/chvn|https://www.chilevision.cl/": {
@@ -577,7 +617,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "chvn|WEB|https://rudo.video/live/chvn?autostart=1&unmute=1|https://www.chilevision.cl/": {
@@ -587,7 +627,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "chv|RUDO|https://rudo.video/live/chv|https://www.chilevision.cl/": {
@@ -597,7 +637,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "chv|WEB|https://rudo.video/live/chv?autostart=1&unmute=1|https://www.chilevision.cl/": {
@@ -607,7 +647,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "chv|WEB|https://www.chilevision.cl/senal-online/|https://www.chilevision.cl/": {
@@ -617,7 +657,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cna|HLS|https://mediacorp-nca-prod-videos-bclive.akamaized.net/6379472319112/ap-southeast-1/6057994443001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGE2ODB1LmVncmVzcy5wcHRpOHciLCJhY2NvdW50X2lkIjoiNjA1Nzk5NDQ0MzAwMSIsImVobiI6Im1lZGlhY29ycC1uY2EtcHJvZC12aWRlb3MtYmNsaXZlLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYwNTc5OTQ0NDMwMDEiXSwianRpIjoiNjM3OTQ3MjMxOTExMiJ9.Cw77amOc6efNO32Sw9nD0SOhjQUc5ewKN8ZWJOPt15Y/playlist-hls.m3u8|https://www.channelnewsasia.com/": {
@@ -627,7 +667,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cna|WEB|https://www.channelnewsasia.com/watch|https://www.channelnewsasia.com/": {
@@ -637,17 +677,17 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "concepciontv|HLS|https://stream.blserver.cl/hls/ctv/index.m3u8|https://concepciontv.cl/": {
    "ok": false,
-   "paso": "lista",
+   "paso": "variante",
    "http": null,
-   "detalle": "TimeoutError: The read operation timed out",
+   "detalle": "Lista sin segmentos",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "concepciontv|WEB|https://concepciontv.cl/en-vivo/|https://concepciontv.cl/": {
@@ -657,7 +697,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "concierto|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/CONCIERTO.mp3|https://envivo.concierto.cl/": {
@@ -667,7 +707,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "contivision|RUDO|https://rudo.video/live/cm|https://www.contivision.cl/": {
@@ -677,7 +717,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "contivision|WEB|https://www.contivision.cl/|https://www.contivision.cl/": {
@@ -687,7 +727,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cooperativa|HLS|https://redirector.rudo.video/hls-audio/db2df219c84229238d39f8af445c586c/cooperativa/cooperativa.smil/playlist.m3u8|https://www.cooperativa.cl/": {
@@ -697,7 +737,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "cooperativa|RUDO|https://rudo.video/live/coopetv|https://www.cooperativa.cl/": {
@@ -707,7 +747,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "corazon|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/CORAZON.mp3|https://envivo.corazon.cl/": {
@@ -717,7 +757,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "d13|RUDO|https://rudo.video/live/13d|https://www.13.cl/": {
@@ -727,7 +767,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "d13|WEB|https://www.13.cl/en-vivo|https://www.13.cl/": {
@@ -737,7 +777,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "decimatv|HLS|https://unlimited6-cl.dps.live/decimatv/decimatv.smil/playlist.m3u8|https://www.decimatv.cl/": {
@@ -747,7 +787,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "decimatv|WEB|https://www.decimatv.cl/|https://www.decimatv.cl/": {
@@ -757,7 +797,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "duna|AUDIO|https://mdstrm.com/audio/67f42f96e464d19a6eda3c7d/icecast.audio|https://duna.cl/": {
@@ -767,7 +807,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "duna|HLS|https://mdstrm.com/live-stream-playlist/67ed8a8d6db4af9a0188555c.m3u8|https://duna.cl/": {
@@ -777,7 +817,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "dw-en|HLS|https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8|https://www.dw.com/": {
@@ -787,7 +827,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "dw-en|WEB|https://www.dw.com/en/live-tv/channel-english|https://www.dw.com/": {
@@ -797,7 +837,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "dw-es|HLS|https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8|https://www.dw.com/": {
@@ -807,7 +847,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "dw-es|WEB|https://www.dw.com/es/live-tv/channel-spanish|https://www.dw.com/": {
@@ -817,7 +857,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ecuadortv|HLS|https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8|https://www.ecuadortv.ec/": {
@@ -827,7 +867,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ecuadortv|WEB|https://www.ecuadortv.ec/en-vivo|https://www.ecuadortv.ec/": {
@@ -837,7 +877,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "el3deconce|HLS|https://5ff3d9babae13.streamlock.net/xedkektnqj/xedkektnqj/playlist.m3u8|https://el3deconce.cl/": {
@@ -847,7 +887,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "el3deconce|WEB|https://el3deconce.cl/|https://el3deconce.cl/": {
@@ -857,7 +897,27 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "epatv|HLS|https://v4.tustreaming.cl:2020/hls/edusauriotv/edusauriotv.m3u8|https://epatv.cl/": {
+   "ok": true,
+   "paso": "segmento",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "epatv|WEB|https://epatv.cl/|https://epatv.cl/": {
+   "ok": true,
+   "paso": "pagina",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "f24-en|HLS|https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8|https://www.france24.com/": {
@@ -867,7 +927,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "f24-en|WEB|https://www.france24.com/en/live|https://www.france24.com/": {
@@ -877,7 +937,7 @@
    "detalle": " Access denied You don't have permission to access the page you requested. What is this page? The website you are visiting is protected. For security reasons th",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "f24-es|HLS|https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8|https://www.france24.com/": {
@@ -887,7 +947,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "f24-es|WEB|https://www.france24.com/es/en-vivo|https://www.france24.com/": {
@@ -897,7 +957,7 @@
    "detalle": " Access denied You don't have permission to access the page you requested. What is this page? The website you are visiting is protected. For security reasons th",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "festival|AUDIO|https://sp001.servidoresph.com:7061/1|https://www.radiofestival.cl/": {
@@ -907,7 +967,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "fmdos|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/FMDOS.mp3|https://www.fmdos.cl/": {
@@ -917,7 +977,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "futuro|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/FUTURO.mp3|https://envivo.futuro.cl/": {
@@ -927,7 +987,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "holvoet|RUDO|https://rudo.video/live/holvoettv|https://holvoet.cl/": {
@@ -937,7 +997,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "holvoet|WEB|https://holvoet.cl/|https://holvoet.cl/": {
@@ -947,7 +1007,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "imagina|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/IMAGINA.mp3|https://envivo.radioimagina.cl/": {
@@ -957,7 +1017,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "infinita|AUDIO|https://mdstrm.com/audio/639b791cea22540890cd1d8b/icecast.audio|https://www.infinita.cl/": {
@@ -967,7 +1027,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "infinita|HLS|https://mdstrm.com/live-stream-playlist/63a066e54ed536087960b550.m3u8|https://www.infinita.cl/": {
@@ -977,7 +1037,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "iquiquetv|HLS|https://origin.skarnetchile.com:8081/iquiquetv-hd/index.m3u8|https://iquiquetv.cl/": {
@@ -987,7 +1047,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "iquiquetv|WEB|https://iquiquetv.cl/senal-online/|https://iquiquetv.cl/": {
@@ -997,7 +1057,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "itv|RUDO|https://rudo.video/live/itv|https://www.itvpatagonia.com/": {
@@ -1007,7 +1067,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "itv|WEB|https://www.itvpatagonia.com/senal-en-vivo/|https://www.itvpatagonia.com/": {
@@ -1017,7 +1077,27 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "lacomarca|HLS|https://v2.tustreaming.cl/lcomarcatv/index.m3u8|https://sites.google.com/view/sitio-la-comarca/inicio": {
+   "ok": true,
+   "paso": "segmento",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "lacomarca|WEB|https://sites.google.com/view/sitio-la-comarca/inicio|https://sites.google.com/view/sitio-la-comarca/inicio": {
+   "ok": true,
+   "paso": "pagina",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "lared|HLS|https://ddycmnicl95kp.cloudfront.net/live/xmw27slnrnv8/master.m3u8|https://www.lared.cl/": {
@@ -1027,7 +1107,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "lared|WEB|https://www.lared.cl/senal-online|https://www.lared.cl/": {
@@ -1037,7 +1117,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "los40|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/LOS40_CHILE.mp3|https://envivo.los40.cl/": {
@@ -1047,7 +1127,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "maray|AUDIO|https://video.mediawebchile.com/stream/8212/stream|https://www.maray.cl/": {
@@ -1057,7 +1137,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "maray|HLS|https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8|https://www.maray.cl/": {
@@ -1067,7 +1147,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "mega|MEGA|https://www.meganoticias.cl/senal-en-vivo/mega/|https://www.mega.cl/": {
@@ -1077,7 +1157,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "mega|WEB|https://www.mega.cl/senal-en-vivo/|https://www.mega.cl/": {
@@ -1087,7 +1167,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "mega|WEB|https://www.meganoticias.cl/senal-en-vivo/mega/|https://www.meganoticias.cl/": {
@@ -1097,7 +1177,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "miradiotv|HLS|https://scl.edge.grupoz.cl/miradio2/live/playlist.m3u8|https://www.miradiotv.cl/": {
@@ -1107,7 +1187,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "miradiotv|WEB|https://www.miradiotv.cl/|https://www.miradiotv.cl/": {
@@ -1117,7 +1197,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "mn|MEGA|https://www.meganoticias.cl/senal-en-vivo/meganoticias|https://www.mega.cl/": {
@@ -1127,7 +1207,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "mn|WEB|https://www.mega.cl/senal-en-vivo/meganoticias/|https://www.mega.cl/": {
@@ -1137,7 +1217,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "mn|WEB|https://www.meganoticias.cl/senal-en-vivo/meganoticias|https://www.meganoticias.cl/": {
@@ -1147,7 +1227,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "nhk|HLS|https://masterpl.hls.nhkworld.jp/hls/w/live/master.m3u8|https://www3.nhk.or.jp/": {
@@ -1157,7 +1237,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "nhk|WEB|https://www3.nhk.or.jp/nhkworld/en/live_tv/|https://www3.nhk.or.jp/": {
@@ -1167,7 +1247,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ntv|HLS|https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8|https://www.tvn.cl/": {
@@ -1177,7 +1257,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ntv|WEB|https://www.tvn.cl/senal-ntv|https://www.tvn.cl/": {
@@ -1187,7 +1267,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "olitv|HLS|https://v4.tustreaming.cl:2020/hls/retroplaytv/retroplaytv.m3u8|https://olitv.cl/": {
@@ -1197,7 +1277,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "olitv|WEB|https://olitv.cl/|https://olitv.cl/": {
@@ -1207,7 +1287,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "once3|HLS|https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8|https://canalonce.mx/": {
@@ -1217,7 +1297,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "once3|WEB|https://canalonce.mx/en-vivo|https://canalonce.mx/": {
@@ -1227,7 +1307,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "osornotv|HLS|https://envivo.osornotv.cl/memfs/cb5800be-330b-40c9-8519-af788c7e29eb.m3u8|https://osornotv.cl/": {
@@ -1237,7 +1317,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "osornotv|WEB|https://osornotv.cl/envivo.html|https://osornotv.cl/": {
@@ -1247,7 +1327,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "paraguaytv|HLS|https://stream.paraguaytv.gov.py/memfs/bbe36fed-9b49-4d1d-adaa-4bd6d1b2e386.m3u8|https://mediosdelestado.gov.py/": {
@@ -1257,17 +1337,17 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "paraguaytv|WEB|https://mediosdelestado.gov.py/en-vivo/|https://mediosdelestado.gov.py/": {
    "ok": true,
    "paso": "pagina",
    "http": null,
-   "detalle": "",
-   "intermitente": false,
+   "detalle": "Intermitente: el primer intento falló en pagina ( TimeoutError: The read operation timed out)",
+   "intermitente": true,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pauta|AUDIO|https://redirector.dps.live/radiopauta/aac/icecast.audio|https://www.pauta.cl/": {
@@ -1277,7 +1357,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pauta|RUDO|https://rudo.video/live/pautatv|https://www.pauta.cl/": {
@@ -1287,7 +1367,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pichilemutv|HLS|https://5ff3d9babae13.streamlock.net/8028/8028/playlist.m3u8|https://pichilemutv.org/": {
@@ -1297,7 +1377,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pichilemutv|WEB|https://pichilemutv.org/|https://pichilemutv.org/": {
@@ -1307,7 +1387,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pinguino|RUDO|https://rudo.video/live/pinguinotv|https://www.elpinguino.com/": {
@@ -1317,7 +1397,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pinguino|WEB|https://www.elpinguino.com/senal-online/|https://www.elpinguino.com/": {
@@ -1327,7 +1407,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "polar|AUDIO|https://radiopolar.giize.com/listen/radio_polar/radio.mp3|https://www.radiopolar.com/": {
@@ -1337,7 +1417,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "polar|HLS|https://polartv.webredirect.org/memfs/319ac83c-e602-4e91-8104-2b5501380b5e.m3u8|https://www.radiopolar.com/": {
@@ -1347,7 +1427,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "positiva|AUDIO|https://redirector.dps.live/positiva/aac/icecast.audio|https://www.positivafm.cl/": {
@@ -1357,7 +1437,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "pudahuel|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/PUDAHUEL.mp3|https://envivo.pudahuel.cl/": {
@@ -1367,7 +1447,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "puranoticia|HLS|https://pnt.janus.cl/playlist/stream.m3u8|https://puranoticia.pnt.cl/": {
@@ -1377,7 +1457,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "puranoticia|WEB|https://puranoticia.pnt.cl/|https://puranoticia.pnt.cl/": {
@@ -1387,7 +1467,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "quellon|RUDO|https://rudo.video/live/tvquellon|https://www.canal2quellon.cl/": {
@@ -1397,7 +1477,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "quellon|WEB|https://www.canal2quellon.cl/|https://www.canal2quellon.cl/": {
@@ -1407,7 +1487,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "radiosol|AUDIO|https://us9.maindigitalstream.com/ssl/7389|https://radiosol.cl/": {
@@ -1417,7 +1497,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "rockandpop|AUDIO|https://playerservices.streamtheworld.com/api/livestream-redirect/ROCK_AND_POP.mp3|https://www.rockandpop.cl/": {
@@ -1427,7 +1507,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "romantica|AUDIO|https://mdstrm.com/audio/639b78f7ff35df084fa7f964/icecast.audio|https://www.romantica.cl/": {
@@ -1437,7 +1517,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "romantica|HLS|https://mdstrm.com/live-stream-playlist/63a0674c1137d408b45d4821.m3u8|https://www.romantica.cl/": {
@@ -1447,7 +1527,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "rtve24|HLS|https://ztnr.rtve.es/ztnr/1694255.m3u8|https://www.rtve.es/": {
@@ -1457,7 +1537,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "rtve24|WEB|https://www.rtve.es/play/videos/directo/canales-lineales/24h/|https://www.rtve.es/": {
@@ -1467,7 +1547,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "sannicolastv|HLS|https://v4.tustreaming.cl/sannicolastv/index.m3u8|https://sannicolastv.cl/": {
@@ -1477,7 +1557,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "sannicolastv|WEB|https://sannicolastv.cl/|https://sannicolastv.cl/": {
@@ -1487,7 +1567,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "senado|HLS|https://janux-tv.senado.cl/playlist/stream.m3u8|https://tv.senado.cl/": {
@@ -1497,7 +1577,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "senado|WEB|https://tv.senado.cl/|https://tv.senado.cl/": {
@@ -1507,7 +1587,7 @@
    "detalle": " Just a moment... *{box-sizing:border-box;margin:0;padding:0}html{line-height:1.15;-webkit-text-size-adjust:100%;color:#313131;font-family:system-ui,-apple-syst",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "senalcolombia|HLS|https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8|https://www.rtvcplay.co/": {
@@ -1517,7 +1597,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "senalcolombia|WEB|https://www.rtvcplay.co/en-vivo/senal-colombia|https://www.rtvcplay.co/": {
@@ -1527,7 +1607,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "sextavision|HLS|https://5ff3d9babae13.streamlock.net/fzkqsdfray/fzkqsdfray/playlist.m3u8|https://www.sextavision.cl/": {
@@ -1537,7 +1617,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "sextavision|WEB|https://www.sextavision.cl/|https://www.sextavision.cl/": {
@@ -1547,7 +1627,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "skynews|HLS|https://linear901-oo-hls0-prd-gtm.delivery.skycdp.com/v1/master/6404a5d732e04991ed59ac7790b61cc065c9aabd/prod-gb-lin-skynews-hls-25-web/master.m3u8|https://news.sky.com/": {
@@ -1557,7 +1637,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "skynews|WEB|https://news.sky.com/watch-live|https://news.sky.com/": {
@@ -1567,7 +1647,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "smtv|RUDO|https://rudo.video/live/smtv|https://www.radiosantamaria.cl/": {
@@ -1577,7 +1657,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "smtv|WEB|https://www.radiosantamaria.cl/santa-maria-tv/|https://www.radiosantamaria.cl/": {
@@ -1587,7 +1667,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "sonar|AUDIO|https://mdstrm.com/audio/5c915724519bce27671c4d15/icecast.audio|https://sonarfm.cl/": {
@@ -1597,7 +1677,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "stv|HLS|https://stv4.janus.cl/playlist/stream.m3u8|https://www.santiagotelevision.cl/": {
@@ -1607,7 +1687,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "stv|WEB|https://www.santiagotelevision.cl/|https://www.santiagotelevision.cl/": {
@@ -1617,7 +1697,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "surtv|HLS|https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8|https://surtv.cl/": {
@@ -1627,7 +1707,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "surtv|WEB|https://surtv.cl/|https://surtv.cl/": {
@@ -1637,7 +1717,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "t13|RUDO|https://rudo.video/live/t13|https://www.t13.cl/": {
@@ -1647,7 +1727,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "t13|WEB|https://rudo.video/live/t13?autostart=1&unmute=1|https://www.t13.cl/": {
@@ -1657,7 +1737,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tele13radio|AUDIO|https://mdstrm.com/audio/5c915613519bce27671c4caa/icecast.audio|https://tele13radio.cl/": {
@@ -1667,7 +1747,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "teleangol|RUDO|https://rudo.video/live/teleangol|https://teleangol.cl/": {
@@ -1677,7 +1757,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "teleangol|WEB|https://teleangol.cl/|https://teleangol.cl/": {
@@ -1687,7 +1767,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "telesur|HLS|https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8|https://mblive.telesur.ultrabase.net/": {
@@ -1697,7 +1777,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "telesur|WEB|https://mblive.telesur.ultrabase.net/|https://mblive.telesur.ultrabase.net/": {
@@ -1707,7 +1787,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "teletrak|HLS|https://teletraktv.janus.cl/playlist/stream.m3u8|https://teletrak.cl/": {
@@ -1717,7 +1797,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "teletrak|WEB|https://teletraktv.janus.cl/player2/player_teletrak.html|https://teletrak.cl/": {
@@ -1727,7 +1807,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "thema|HLS|https://pantera1-100gb-cl-movistar.dps.live/thema/thema.smil/playlist.m3u8|https://www.thematelevision.cl/": {
@@ -1737,7 +1817,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "thema|WEB|https://www.thematelevision.cl/|https://www.thematelevision.cl/": {
@@ -1747,7 +1827,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tn|HLS|https://live-01-01-tn.vodgc.net/TN_DAI_Beta/index.m3u8|https://tn.com.ar/": {
@@ -1757,7 +1837,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tn|WEB|https://tn.com.ar/envivo/24hs/|https://tn.com.ar/": {
@@ -1767,7 +1847,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "trtworld|HLS|https://tv-trtworld.medya.trt.com.tr/master.m3u8|https://www.trtworld.com/": {
@@ -1777,7 +1857,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "trtworld|WEB|https://www.trtworld.com/live|https://www.trtworld.com/": {
@@ -1787,7 +1867,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvcanaria|HLS|https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8|https://cdnapi.codev8.net/": {
@@ -1797,7 +1877,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvcanaria|WEB|https://rtvc.es/en-directo/|https://rtvc.es/": {
@@ -1807,7 +1887,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvchile|HLS|https://mdstrm.com/live-stream-playlist/533adcc949386ce765657d7c.m3u8|https://www.tvn.cl/": {
@@ -1817,7 +1897,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvchile|WEB|https://www.tvn.cl/tvchile|https://www.tvn.cl/": {
@@ -1827,7 +1907,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tve-int|HLS|https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8|https://www.rtve.es/": {
@@ -1837,7 +1917,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tve-int|WEB|https://www.rtve.es/play/tve-internacional/|https://www.rtve.es/": {
@@ -1847,7 +1927,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvinet|RUDO|https://rudo.video/live/inet2|https://tvinet.cl/": {
@@ -1857,7 +1937,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvinet|WEB|https://tvinet.cl/|https://tvinet.cl/": {
@@ -1867,7 +1947,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvmas|RUDO|https://rudo.video/live/tvmas|https://www.tvmas.tv/": {
@@ -1877,7 +1957,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvmas|WEB|https://www.tvmas.tv/page/en-vivo/|https://www.tvmas.tv/": {
@@ -1887,7 +1967,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvn3|HLS|https://mdstrm.com/live-stream-playlist/5653641561b4eba30a7e4929.m3u8|https://www.tvn.cl/": {
@@ -1897,7 +1977,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvn3|WEB|https://www.tvn.cl/tvn3|https://www.tvn.cl/": {
@@ -1907,7 +1987,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvn|TVN|https://live.tvn.cl/?tvn_subseccion=senal-tvn|https://www.tvn.cl/": {
@@ -1917,7 +1997,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvn|WEB|https://live.tvn.cl/?tvn_subseccion=senal-tvn|https://www.tvn.cl/": {
@@ -1927,7 +2007,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvn|WEB|https://www.tvn.cl/en-vivo|https://www.tvn.cl/": {
@@ -1937,7 +2017,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvosanvicente|HLS|https://5ff3d9babae13.streamlock.net/8014/8014/playlist.m3u8|https://www.tvosanvicente.cl/": {
@@ -1947,7 +2027,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvosanvicente|WEB|https://www.tvosanvicente.cl/envivo/|https://www.tvosanvicente.cl/": {
@@ -1957,7 +2037,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvperu|HLS|https://cdnhd.iblups.net/hls/777b4d4cc0984575a7d14f6ee57dbcaf7.m3u8|https://irtp-player.iblups.net/": {
@@ -1967,7 +2047,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvperu|WEB|https://www.irtpplay.gob.pe/tvperu/envivo|https://www.irtpplay.gob.pe/": {
@@ -1977,7 +2057,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvpublica|HLS|https://g4.mc-hor.transport.edge-access.net/b16/ngrp:c7_vivo01_dai_source-20001_all/playlist.m3u8|https://vmf.edge-apps.net/": {
@@ -1987,7 +2067,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvpublica|WEB|https://www.canal7.com.ar/vivo|https://www.canal7.com.ar/": {
@@ -1997,7 +2077,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvr|RUDO|https://rudo.video/live/tvr|https://www.tvr.cl/": {
@@ -2007,7 +2087,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvr|WEB|https://www.tvr.cl/|https://www.tvr.cl/": {
@@ -2017,7 +2097,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvuct|RUDO|https://rudo.video/live/uct|https://tvuct.cl/": {
@@ -2027,7 +2107,7 @@
    "detalle": " Not found Not found ",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvuct|WEB|https://tvuct.cl/|https://tvuct.cl/": {
@@ -2037,7 +2117,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvunam|HLS|https://5fc584f3f19c9.streamlock.net/tvunam/videotvunam/playlist.m3u8|https://tv.unam.mx/": {
@@ -2047,7 +2127,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvunam|WEB|https://tv.unam.mx/en-vivo/|https://tv.unam.mx/": {
@@ -2057,7 +2137,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvu|RUDO|https://rudo.video/live/tvu|https://www.tvu.cl/": {
@@ -2067,7 +2147,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "tvu|WEB|https://www.tvu.cl/vivo|https://www.tvu.cl/": {
@@ -2077,7 +2157,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "uchileradio|AUDIO|https://sonic-us.arkeo.cl/8094/;|https://radio.uchile.cl/": {
@@ -2087,7 +2167,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "uchiletv|RUDO|https://rudo.video/live/uchiletv|https://tv.uchile.cl/": {
@@ -2097,7 +2177,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "uchiletv|WEB|https://tv.uchile.cl/|https://tv.uchile.cl/": {
@@ -2107,7 +2187,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ucvtv2|RUDO|https://rudo.video/live/ucvtveventos|https://ucvtv.cl/": {
@@ -2117,7 +2197,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ucvtv2|WEB|https://ucvtv.cl/|https://ucvtv.cl/": {
@@ -2127,7 +2207,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ucvtv|RUDO|https://rudo.video/live/ucvtv2|https://ucvtv.cl/": {
@@ -2137,7 +2217,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "ucvtv|WEB|https://ucvtv.cl/|https://ucvtv.cl/": {
@@ -2147,7 +2227,27 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "uniregion|HLS|https://5ff3d9babae13.streamlock.net/ubyecbxnfd/ubyecbxnfd/playlist.m3u8|https://uniregion.cl/": {
+   "ok": true,
+   "paso": "segmento",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
+   "lugar": "Chile"
+  },
+  "uniregion|WEB|https://uniregion.cl/en-vivo/|https://uniregion.cl/": {
+   "ok": true,
+   "paso": "pagina",
+   "http": null,
+   "detalle": "",
+   "intermitente": false,
+   "bloqueo_pais": false,
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "universo|AUDIO|https://redirector.dps.live/universo/aac/icecast.audio|https://universo.cl/": {
@@ -2157,7 +2257,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "utalca|RUDO|https://rudo.video/live/campustv|https://tv.utalca.cl/": {
@@ -2167,7 +2267,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "utalca|WEB|https://tv.utalca.cl/|https://tv.utalca.cl/": {
@@ -2177,7 +2277,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "utv|HLS|https://v2.tustreaming.cl/utv/index.m3u8|https://utv.cl/": {
@@ -2187,7 +2287,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "utv|WEB|https://utv.cl/|https://utv.cl/": {
@@ -2197,7 +2297,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "versotv|HLS|https://verso.coopcom.cl/live/SHf6GLCpn4hDSpWdzaDzgX0ciU82/index.m3u8|https://versotv.cl/": {
@@ -2207,7 +2307,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "versotv|WEB|https://versotv.cl/|https://versotv.cl/": {
@@ -2217,7 +2317,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "vtv|RUDO|https://rudo.video/live/vtv|https://www.diariovtv.cl/": {
@@ -2227,7 +2327,7 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   },
   "vtv|WEB|https://www.diariovtv.cl/|https://www.diariovtv.cl/": {
@@ -2237,14 +2337,14 @@
    "detalle": "",
    "intermitente": false,
    "bloqueo_pais": false,
-   "fecha": "2026-12-13T22:09:22+00:00",
+   "fecha": "2026-12-13T22:17:22+00:00",
    "lugar": "Chile"
   }
  },
  "ultima_verificacion": {
-  "fecha": "2026-12-13T22:09:22+00:00",
+  "fecha": "2026-12-13T22:17:22+00:00",
   "origen": "chile",
   "lugar": "Chile",
-  "fuentes_actualizadas": 224
+  "fuentes_actualizadas": 234
  }
 }
