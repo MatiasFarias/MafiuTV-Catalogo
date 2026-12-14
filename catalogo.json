@@ -1,5 +1,5 @@
 {
- "version": 19,
+ "version": 20,
  "updated": "2026-12-13",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
@@ -3456,25 +3456,25 @@
  ],
  "app": {
   "oficial": {
-   "version": "3.1.8",
-   "code": 19,
-   "url": "https://github.com/MatiasFarias/MafiuTV-Catalogo/releases/download/app-3.1.8/MafiuTV-3.1.8.apk",
-   "sha256": "5294a07eefa1f698b2477920b1732c9d0b2078d5d65e7b8698b4ca0d51956932",
-   "size": 2735685
+   "version": "3.1.9",
+   "code": 20,
+   "url": "https://github.com/MatiasFarias/MafiuTV-Catalogo/releases/download/app-3.1.9/MafiuTV-3.1.9.apk",
+   "sha256": "d435c1c6bd38ddb01a035586f7b2b0720f492fc992be804f7d4c308d6e4d4542",
+   "size": 3082117
   },
   "legacy": {
-   "version": "3.1.8",
-   "code": 19,
-   "url": "https://github.com/MatiasFarias/MafiuTV-Catalogo/releases/download/app-3.1.8/MafiuTV-3.1.8-legacy.apk",
-   "sha256": "d1537d31076dcb70e5daf42a069363414f0effd0ae34aa84b6b7403986895f22",
-   "size": 2767290
+   "version": "3.1.9",
+   "code": 20,
+   "url": "https://github.com/MatiasFarias/MafiuTV-Catalogo/releases/download/app-3.1.9/MafiuTV-3.1.9-legacy.apk",
+   "sha256": "839cf435ddd24ca75507c7424eb46c7847b30bdcbea259465594e51f5043a136",
+   "size": 3115475
   },
   "cl.mafiu.nicotv/oficial": {
-   "version": "3.1.8",
-   "code": 19,
-   "url": "https://github.com/MatiasFarias/MafiuTV-Catalogo/releases/download/app-3.1.8/NicoTV-3.1.8.apk",
-   "sha256": "3d0d773a56f0436e61a9c4cb059fa7c82dfc0eb91d151b5a3e84bf98526e557f",
-   "size": 2680765
+   "version": "3.1.9",
+   "code": 20,
+   "url": "https://github.com/MatiasFarias/MafiuTV-Catalogo/releases/download/app-3.1.9/NicoTV-3.1.9.apk",
+   "sha256": "fcff766aa2f16527151371114aaf79e6142c9d67d3f1e763e9a0a22392452292",
+   "size": 3027193
   }
  }
 }

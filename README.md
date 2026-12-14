@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 19** · 125 señales · 🟢 123 · 🟡 0 · 🔴 2 · ⚪ 0
+**Catálogo versión 20** · 125 señales · 🟢 123 · 🟡 0 · 🔴 2 · ⚪ 0
 
 Última verificación: 13-12-2026 19:17 (hora de Chile) desde Chile.
 
