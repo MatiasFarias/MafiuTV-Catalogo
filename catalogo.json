@@ -1,5 +1,5 @@
 {
- "version": 22,
+ "version": 23,
  "updated": "2026-12-28",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
@@ -3512,6 +3512,26 @@
      "kind": "HLS",
      "url": "https://redirector.rudo.video/hls-audio/33bdcde6d13173cbf9b4d5a9b2627384/candela/candela.smil/playlist.m3u8",
      "referer": "https://www.radiocandela.cl/",
+     "family": "",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "fmtiempo",
+   "number": 230,
+   "section": "radio",
+   "name": "FM Tiempo",
+   "subtitle": "Hits de los 70, 80 y 90",
+   "radio": true,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/fmtiempo.png",
+   "website": "https://www.fmtiempo.cl/",
+   "sources": [
+    {
+     "name": "Señal en vivo de FM Tiempo",
+     "kind": "AUDIO",
+     "url": "https://mdstrm.com/audio/639b7943e0a27908a55dbf9e/icecast.audio",
+     "referer": "https://www.fmtiempo.cl/",
      "family": "",
      "automatic": true
     }

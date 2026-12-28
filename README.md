@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 22** · 127 señales · 🟢 125 · 🟡 1 · 🔴 1 · ⚪ 0
+**Catálogo versión 23** · 128 señales · 🟢 125 · 🟡 1 · 🔴 1 · ⚪ 1
 
 Última verificación: 28-12-2026 10:32 (hora de Chile) desde Chile.
 
@@ -185,4 +185,5 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 227 | Radioactiva | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 | 228 | Positiva FM | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 | 229 | Radio Candela | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 230 | FM Tiempo | ⚪ Sin verificar | — |  |
 <!-- estado:fin -->
