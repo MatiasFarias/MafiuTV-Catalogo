@@ -30,7 +30,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 21** · 125 señales · 🟢 114 · 🟡 1 · 🔴 0 · ⚪ 10
+**Catálogo versión 22** · 127 señales · 🟢 113 · 🟡 0 · 🔴 0 · ⚪ 14
 
 Última verificación: 27-12-2026 15:08 (hora de Chile) desde GitHub Actions (EE. UU.).
 
@@ -61,6 +61,8 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 17 | UChile TV | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
 | 18 | Santiago TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 19 | UCV TV | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
+| 38 | Mega 2 | ⚪ Sin verificar | — |  |
+| 39 | MegaTiempo | ⚪ Sin verificar | — |  |
 | 40 | CDTV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 41 | Deportes13 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 42 | 13 Go 1 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
@@ -88,7 +90,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 30 | TVU | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 31 | TV UCT | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 32 | Teleangol | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 33 | Décima TV | 🟢 Funciona | 25-12-2026 15:47 · GitHub Actions (EE. UU.) |  |
+| 33 | Décima TV | ⚪ Funciona, sin confirmar desde 25-12-2026 | 25-12-2026 15:47 · GitHub Actions (EE. UU.) |  |
 | 34 | Canal 2 Quellón | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 35 | Santa María TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 36 | ITV Patagonia | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
@@ -171,7 +173,7 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 | 215 | Bío-Bío Concepción | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 216 | Radio Festival | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 217 | Radio Maray | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 218 | Radio Polar | 🟡 Funciona con respaldo | 25-12-2026 15:47 · GitHub Actions (EE. UU.) |  |
+| 218 | Radio Polar | ⚪ Funciona, sin confirmar desde 17-12-2026 | 17-12-2026 14:57 · GitHub Actions (EE. UU.) |  |
 | 219 | Radio Sol | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 220 | Radio Corazón | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
 | 221 | FM Dos | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |

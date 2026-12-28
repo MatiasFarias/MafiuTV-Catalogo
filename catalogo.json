@@ -1,6 +1,6 @@
 {
- "version": 21,
- "updated": "2026-12-13",
+ "version": 22,
+ "updated": "2026-12-28",
  "update_url": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/catalogo.json",
  "sections": [
   {
@@ -622,6 +622,70 @@
      "referer": "https://ucvtv.cl/",
      "family": "web",
      "automatic": false
+    }
+   ]
+  },
+  {
+   "id": "mega2",
+   "number": 38,
+   "section": "mas",
+   "name": "Mega 2",
+   "subtitle": "Segunda señal de Mega",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/mega2.png",
+   "website": "https://www.mega.cl/senal-en-vivo/senal-mega-2/",
+   "sources": [
+    {
+     "name": "Señal IPTV de Mega 2",
+     "kind": "MEGA",
+     "url": "https://www.mega.cl/senal-en-vivo/senal-mega-2/",
+     "referer": "https://www.mega.cl/",
+     "family": "mediastream",
+     "automatic": true
+    },
+    {
+     "name": "Reproductor oficial de Mega 2",
+     "kind": "WEB",
+     "url": "https://www.mega.cl/senal-en-vivo/senal-mega-2/",
+     "referer": "https://www.mega.cl/",
+     "family": "mediastream",
+     "automatic": true
+    }
+   ]
+  },
+  {
+   "id": "megatiempo",
+   "number": 39,
+   "section": "mas",
+   "name": "MegaTiempo",
+   "subtitle": "El tiempo en Chile · Mega",
+   "radio": false,
+   "logo": "https://raw.githubusercontent.com/MatiasFarias/MafiuTV-Catalogo/main/logos/megatiempo.png",
+   "website": "https://www.mega.cl/senal-en-vivo/megatiempo/",
+   "sources": [
+    {
+     "name": "Señal IPTV de MegaTiempo",
+     "kind": "MEGA",
+     "url": "https://www.mega.cl/senal-en-vivo/megatiempo/",
+     "referer": "https://www.mega.cl/",
+     "family": "mediastream",
+     "automatic": true
+    },
+    {
+     "name": "MegaTiempo desde Meganoticias",
+     "kind": "MEGA",
+     "url": "https://www.meganoticias.cl/senal-en-vivo/megatiempo/",
+     "referer": "https://www.mega.cl/",
+     "family": "mediastream",
+     "automatic": true
+    },
+    {
+     "name": "Reproductor oficial de MegaTiempo",
+     "kind": "WEB",
+     "url": "https://www.mega.cl/senal-en-vivo/megatiempo/",
+     "referer": "https://www.mega.cl/",
+     "family": "mediastream",
+     "automatic": true
     }
    ]
   },
