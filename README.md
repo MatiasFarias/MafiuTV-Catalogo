@@ -30,159 +30,159 @@ Las correcciones de fuentes se publican como un catálogo nuevo firmado; no las 
 🟢 Funciona · 🟡 Funciona con una fuente de respaldo · 🔴 Caída · ⚪ Sin verificar
 
 <!-- estado:inicio -->
-**Catálogo versión 22** · 127 señales · 🟢 113 · 🟡 0 · 🔴 0 · ⚪ 14
+**Catálogo versión 22** · 127 señales · 🟢 125 · 🟡 1 · 🔴 1 · ⚪ 0
 
-Última verificación: 27-12-2026 15:08 (hora de Chile) desde GitHub Actions (EE. UU.).
+Última verificación: 28-12-2026 10:32 (hora de Chile) desde Chile.
 
 ### Nacional
 
 | N.º | Canal | Estado | Última verificación | Detalle |
 |---:|---|---|---|---|
-| 1 | Canal 13 | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 2 | Mega | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 3 | Chilevisión | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 4 | TVN | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 5 | T13 En Vivo | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 6 | Meganoticias Ahora | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 7 | CHV Noticias | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 8 | 24 Play | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
+| 1 | Canal 13 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 2 | Mega | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 3 | Chilevisión | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 4 | TVN | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 5 | T13 En Vivo | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 6 | Meganoticias Ahora | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 7 | CHV Noticias | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 8 | 24 Play | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 
 ### Más Chile
 
 | N.º | Canal | Estado | Última verificación | Detalle |
 |---:|---|---|---|---|
-| 10 | NTV | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 11 | TV Senado | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 12 | La Red | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 13 | TV+ | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 14 | TVN 3 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 15 | TV Chile | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 16 | Bío Bío TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 17 | UChile TV | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 18 | Santiago TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 19 | UCV TV | ⚪ Funciona, sin confirmar desde 13-12-2026 | 13-12-2026 19:17 · Chile |  |
-| 38 | Mega 2 | ⚪ Sin verificar | — |  |
-| 39 | MegaTiempo | ⚪ Sin verificar | — |  |
-| 40 | CDTV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 41 | Deportes13 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 42 | 13 Go 1 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 43 | 13 Go Humor | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 44 | 13 Go Viajes | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 45 | Teletrak | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 46 | UCV TV 2 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 47 | EPA TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 48 | La Comarca TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
+| 10 | NTV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 11 | TV Senado | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 12 | La Red | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 13 | TV+ | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 14 | TVN 3 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 15 | TV Chile | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 16 | Bío Bío TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 17 | UChile TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 18 | Santiago TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 19 | UCV TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 38 | Mega 2 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 39 | MegaTiempo | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 40 | CDTV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 41 | Deportes13 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 42 | 13 Go 1 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 43 | 13 Go Humor | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 44 | 13 Go Viajes | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 45 | Teletrak | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 46 | UCV TV 2 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 47 | EPA TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 48 | La Comarca TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 
 ### Regionales
 
 | N.º | Canal | Estado | Última verificación | Detalle |
 |---:|---|---|---|---|
-| 20 | Iquique TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 21 | Antofagasta TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 22 | Holvoet TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 23 | Thema TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 24 | TVR | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 25 | VTV Aconcagua | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 26 | Canal 2 San Antonio | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 27 | UTalca TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 28 | Contivisión | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 29 | Canal 9 Bío-Bío | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 30 | TVU | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 31 | TV UCT | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 32 | Teleangol | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 33 | Décima TV | ⚪ Funciona, sin confirmar desde 25-12-2026 | 25-12-2026 15:47 · GitHub Actions (EE. UU.) |  |
-| 34 | Canal 2 Quellón | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 35 | Santa María TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 36 | ITV Patagonia | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 37 | Pingüino TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 50 | Puranoticia TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 51 | Sextavisión | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 52 | Concepción TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 53 | El 3 de Conce | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 54 | Osorno TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 55 | Atacama Noticias | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 56 | Mi Radio TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 57 | Verso TV | 🟢 Funciona | 26-12-2026 14:43 · GitHub Actions (EE. UU.) |  |
-| 58 | Oli TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 59 | Pichilemu TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 60 | TVO San Vicente | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 61 | UTV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 62 | Canal 30 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 63 | San Nicolás TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 64 | Tvinet | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 65 | Calbuco Net | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 66 | Canal 11 Aysén | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 67 | SurTV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 68 | Uniregión | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 69 | ADA TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 70 | Caldera Visión | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
+| 20 | Iquique TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 21 | Antofagasta TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 22 | Holvoet TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 23 | Thema TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 24 | TVR | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 25 | VTV Aconcagua | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 26 | Canal 2 San Antonio | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 27 | UTalca TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 28 | Contivisión | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 29 | Canal 9 Bío-Bío | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 30 | TVU | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 31 | TV UCT | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 32 | Teleangol | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 33 | Décima TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 34 | Canal 2 Quellón | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 35 | Santa María TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 36 | ITV Patagonia | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 37 | Pingüino TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 50 | Puranoticia TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 51 | Sextavisión | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 52 | Concepción TV | 🔴 Caída | 28-12-2026 10:32 · Chile | variante: Lista sin segmentos |
+| 53 | El 3 de Conce | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 54 | Osorno TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 55 | Atacama Noticias | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 56 | Mi Radio TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 57 | Verso TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 58 | Oli TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 59 | Pichilemu TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 60 | TVO San Vicente | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 61 | UTV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 62 | Canal 30 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 63 | San Nicolás TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 64 | Tvinet | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 65 | Calbuco Net | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 66 | Canal 11 Aysén | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 67 | SurTV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 68 | Uniregión | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 69 | ADA TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 70 | Caldera Visión | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 
 ### Internacional
 
 | N.º | Canal | Estado | Última verificación | Detalle |
 |---:|---|---|---|---|
-| 100 | DW Español | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 101 | France 24 Español | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 102 | Canal 24 Horas | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 103 | TVE Internacional | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 104 | TV Pública | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 105 | TN | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 106 | teleSUR | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 107 | Señal Colombia | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 108 | Canal Once | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 109 | Canal 22 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 110 | TV UNAM | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 111 | Ecuador TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 112 | Paraguay TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 113 | DW English | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 114 | France 24 English | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 115 | Al Jazeera English | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 116 | NHK World-Japan | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 117 | CBS News 24/7 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 118 | Sky News | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 119 | Bloomberg TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 120 | Arirang TV | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 121 | Canal IPe | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 122 | TV Perú | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 123 | Once 3 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 124 | Canal 26 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 125 | Canal Sur | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 126 | Televisión Canaria | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 127 | TRT World | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 128 | CNA | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
+| 100 | DW Español | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 101 | France 24 Español | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 102 | Canal 24 Horas | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 103 | TVE Internacional | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 104 | TV Pública | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 105 | TN | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 106 | teleSUR | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 107 | Señal Colombia | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 108 | Canal Once | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 109 | Canal 22 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 110 | TV UNAM | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 111 | Ecuador TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 112 | Paraguay TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 113 | DW English | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 114 | France 24 English | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 115 | Al Jazeera English | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 116 | NHK World-Japan | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 117 | CBS News 24/7 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 118 | Sky News | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 119 | Bloomberg TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 120 | Arirang TV | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 121 | Canal IPe | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 122 | TV Perú | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 123 | Once 3 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 124 | Canal 26 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 125 | Canal Sur | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 126 | Televisión Canaria | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 127 | TRT World | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 128 | CNA | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 
 ### Radios
 
 | N.º | Canal | Estado | Última verificación | Detalle |
 |---:|---|---|---|---|
-| 200 | Cooperativa | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 201 | Radio Bío-Bío | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 202 | ADN Radio | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 203 | Radio Agricultura | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 204 | Tele13 Radio | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 205 | Radio Pauta | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 206 | Radio Duna | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 207 | Radio Futuro | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 208 | Rock & Pop | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 209 | Radio Concierto | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 210 | Radio Pudahuel | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 211 | Radio Infinita | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 212 | Radio Carolina | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 213 | Radio Beethoven | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 214 | Radio U. de Chile | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 215 | Bío-Bío Concepción | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 216 | Radio Festival | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 217 | Radio Maray | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 218 | Radio Polar | ⚪ Funciona, sin confirmar desde 17-12-2026 | 17-12-2026 14:57 · GitHub Actions (EE. UU.) |  |
-| 219 | Radio Sol | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 220 | Radio Corazón | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 221 | FM Dos | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 222 | Radio Imagina | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 223 | Los 40 | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 224 | Radio Romántica | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 225 | Radio Universo | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 226 | Sonar FM | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 227 | Radioactiva | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 228 | Positiva FM | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
-| 229 | Radio Candela | 🟢 Funciona | 27-12-2026 15:08 · GitHub Actions (EE. UU.) |  |
+| 200 | Cooperativa | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 201 | Radio Bío-Bío | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 202 | ADN Radio | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 203 | Radio Agricultura | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 204 | Tele13 Radio | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 205 | Radio Pauta | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 206 | Radio Duna | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 207 | Radio Futuro | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 208 | Rock & Pop | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 209 | Radio Concierto | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 210 | Radio Pudahuel | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 211 | Radio Infinita | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 212 | Radio Carolina | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 213 | Radio Beethoven | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 214 | Radio U. de Chile | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 215 | Bío-Bío Concepción | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 216 | Radio Festival | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 217 | Radio Maray | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 218 | Radio Polar | 🟡 Funciona con respaldo | 28-12-2026 10:32 · Chile |  |
+| 219 | Radio Sol | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 220 | Radio Corazón | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 221 | FM Dos | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 222 | Radio Imagina | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 223 | Los 40 | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 224 | Radio Romántica | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 225 | Radio Universo | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 226 | Sonar FM | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 227 | Radioactiva | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 228 | Positiva FM | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
+| 229 | Radio Candela | 🟢 Funciona | 28-12-2026 10:32 · Chile |  |
 <!-- estado:fin -->
